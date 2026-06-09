@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Preethi Portfolio</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<nav>
+
+<h2>Preethi</h2>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#intern">Intern</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<h1>Hi, I'm Preethi</h1>
+
+<p>Full Stack Developer Intern</p>
+
+<a href="#contact" class="btn">Contact Me</a>
+
+</section>
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<p>
+Final year student interested in Full Stack Development,
+Web Technologies and Software Development.
+</p>
+
+</section>
+<section id="education">
+
+<h2>Education</h2>
+
+<div class="project">
+    <h3>Bachelor's Degree</h3>
+    <p>Final Year Student</p>
+    <p>CGPA: 8.52</p>
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="card-container">
+
+<div class="card">Python</div>
+<div class="card">C</div>
+<div class="card">HTML</div>
+<div class="card">CSS</div>
+<div class="card">JavaScript</div>
+<div class="card">SQL</div>
+<div class="card">VS Code</div>
+<div class="card">Google Colab</div>
+
+</div>
+
+</section>
+<section id="internship">
+
+<h2>Internship Experience</h2>
+
+<div class="project">
+    <h3>Full Stack Web Development Intern</h3>
+    <p>Pydun Technology</p>
+    <p>Worked on frontend and backend web development projects.</p>
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="project">
+
+<h3>Portfolio Website</h3>
+
+<p>
+Responsive Portfolio Website using Flask,
+HTML, CSS and JavaScript.
+</p>
+
+</div>
+
+<div class="project">
+
+<h3>Blood Donation System</h3>
+
+<p>
+Web application for blood donor management.
+</p>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact Me</h2>
+
+<input type="text" id="name" placeholder="Your Name">
+
+<input type="email" id="email" placeholder="Your Email">
+
+<textarea id="message" placeholder="Message"></textarea>
+
+<button onclick="sendMessage()">Send</button>
+
+<p id="result"></p>
+<p><strong>Email:</strong> preevijayan04@gmail.com</p>
+
+<p><strong>LinkedIn:</strong>
+<a href="https://www.linkedin.com/in/preethi-t-v-7382362a2?utm_source=share_via&utm_content=profile&utm_medium=member_android target="_blank">
+LinkedIn Profile
+</a>
+</p>
+
+</section>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
