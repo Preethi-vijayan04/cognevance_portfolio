@@ -31,6 +31,7 @@ cognevance_portfolio/
 * messages.json
 * templates/
 * static/
+
 ##author
 
 Preethi T V
